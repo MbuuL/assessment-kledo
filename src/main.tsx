@@ -4,10 +4,14 @@ import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import "./index.css";
 
+import FilterPage from "./FilterPage";
+import { loader as FilterLoader } from "./Filter.loader";
+
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <div>Hello World</div>,
+    element: <FilterPage />,
+    loader: FilterLoader,
   },
 ]);
 
